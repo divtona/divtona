@@ -1,4 +1,4 @@
-<!-- 👋 Profil GitHub de Divin AGBENOHEVI — dépôt spécial : son README s'affiche en haut de github.com/LelouchEmperouge0 -->
+<!-- 👋 Profil GitHub de Divin AGBENOHEVI — dépôt spécial : son README s'affiche en haut de github.com/divtona -->
 
 <div align="center">
 
@@ -113,23 +113,23 @@ class Developer {
 | **EDOMATCH — Jobseeker Portal** | UI complète + tri de CV par IA + CV Builder IA | React · Vue · Nuxt · TypeScript · Strapi |
 | **Business.app (ATS)** | Module SaaS : offres, évaluation auto des candidats, AI-Hiring | React · TypeScript |
 | **HR-Suite** | Paie internationale (Ghana, Côte d'Ivoire), i18n FR/EN/NL, QA | Vue · Vitest |
-| **[IntrefGoogle](https://github.com/LelouchEmperouge0/IntrefGoogle)** | Projet d'intégration web | Vue |
-| **[EphemTail](https://github.com/LelouchEmperouge0/EphemTail)** | Éphémérides — interface moderne | Vue · Tailwind |
-| **[pathfinder](https://github.com/LelouchEmperouge0/pathfinder)** | Projet web | PHP |
-| **[OVL-MD](https://github.com/LelouchEmperouge0/OVL-MD)** | Bot WhatsApp multi-device | JavaScript |
+| **[IntrefGoogle](https://github.com/divtona/IntrefGoogle)** | Projet d'intégration web | Vue |
+| **[EphemTail](https://github.com/divtona/EphemTail)** | Éphémérides — interface moderne | Vue · Tailwind |
+| **[pathfinder](https://github.com/divtona/pathfinder)** | Projet web | PHP |
+| **[OVL-MD](https://github.com/divtona/OVL-MD)** | Bot WhatsApp multi-device | JavaScript |
 
 ---
 
 ## 📊 Mes stats GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LelouchEmperouge0&show_icons=true&theme=react-dark&count_private=true" alt="Stats GitHub" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LelouchEmperouge0&layout=compact&theme=react-dark" alt="Top langages" height="165"/>
-  <img src="https://streak-stats.demolab.com?user=LelouchEmperouge0&theme=react-dark" alt="Streak GitHub" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=divtona&show_icons=true&theme=react-dark&count_private=true" alt="Stats GitHub" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divtona&layout=compact&theme=react-dark" alt="Top langages" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=divtona&theme=react-dark" alt="Streak GitHub" height="165"/>
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=LelouchEmperouge0&theme=react-dark&no-frame=true&row=1&column=6" alt="Trophées GitHub"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=divtona&theme=react-dark&no-frame=true&row=1&column=6" alt="Trophées GitHub"/>
 </div>
 
 ---
